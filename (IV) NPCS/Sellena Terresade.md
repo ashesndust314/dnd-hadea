@@ -1,0 +1,2 @@
+The current headmaster of the Faculty of Arcane Magic at the [[Royal University of Karst]]
+obtained her position due to her work in the development of the colossal protective ward that still shields the entire city of Karst to this day

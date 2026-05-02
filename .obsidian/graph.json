@@ -1,0 +1,51 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": false,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "path:\"(II) Session Notes\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 4749855
+      }
+    },
+    {
+      "query": "path:\"(IV) NPCS/Hadean Knights\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 11018015
+      }
+    },
+    {
+      "query": "path:\"(V) Major Events\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 7821853
+      }
+    },
+    {
+      "query": "path:\"(IV) NPCS/Ashen Order\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 6441803
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.4370144290781911,
+  "close": false
+}

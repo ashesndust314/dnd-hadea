@@ -1,0 +1,56 @@
+everyones kinda murmuring once they find out the news that zhrenir's not killing remnis anymore
+
+v - alright, i wont ask what jsut happened, i assume it was between you and zhrenir, right?
+e - mm. naturally.
+v - okay, alright. i see you two aren't on the best of relations, i think. listen, the older folk outside they're furious with you. i know its really awkward, but i know the marked one - the title, that thing - thats been a story for forever around here. it's kinda like a child story. look, all im saying is, its a bit of a shock, but, if this is the plan now, i know for a fact that the majority of this house will listen to you. theyve been calling fro blood for the last, god knows how long, do you.. do you just want time to figure things out. you will have to talk to them eventually, just to diffuse things. 
+
+grudge between ufeltor and deostrix - as told by veltala
+she takes us to a church of xallazar
+v - my father could never shut up about this place, follow me. 
+- shes goes down the pews towards a locked door at the back of the church, we see a mural at the back of the church, she lights the torches on either side
+v - if i may ask again... yk what, lets just avoid that question entirely. how angry was zhrenir towards you? pissed off?
+e - i mean he kinda just perpetually existed in that state. he hated me, hates me. yk, when they were bargaining not to kill remnis he insisted that he "just wanted that one"
+v - listen, when your family and our family's side split, it wasn't really um.. when the karr family left the shadowfell, they went to ufeltor, pledged their allegiance to zhrenir, and severed their ties to the raven queen. most of the family agreed that worship to stolas was a much better deal for tham than worshipping the raven queen, that being said, some of the members of the family still couldn't forgive zhrenir for what he did - in the years, centruies prior to that, im sure youre familiar with zhrenir's tirade against the raven queen. rather than an immediate change of mind, they - your side of the family - they never planned on worshipping zhrenir to begin with, well, they did, more of a false worhsip than anything. of course zhrenir still accommodated. and over time, that rift grew more and more, and somewhere along the line, zhrenir understood that your side of the family hated him, even so he still held up his sdie of the bargain to make sure that hte raven queen didn't come for them. then, one day, there was fire. smoke in the town. youre not the first marked one. there was another one, like you, he was meant to bridge to gap between the two sides of the family, who worhsipped zhrenir vehemently, and the other side who was growing apart form him, and one fateful night, your side of the family killed that chosen. his name was rylanor. it was... 18 hours of brutal... honestly i think i can let your imagination run.  cuz house karr went from at least 1000 to 200. and after burning nearly all of his temples, they left. and the rest of the family - well, the rest of the town - they pleaded with zhrenir to do something, anything, so he pursued. and guess which diety came to stop him. no previous history, no nothing, and to be fair, credit to remnis, hes a very territorial diety, zhrenir believed that he had no reason to help your side of the family, but remnis still protected them. ive never seen such a drastic shift in the stories when it came to zhrenir after that day. i know its difficult to believe but i know hes noble. and everyday since then house karr has prayed to zhrenir to remember the grudge. every day.
+e - was he always a deity of vengence? for how long? how much has a century of hatred created? 
+v - you'll have to ask him yourself. [shes going to pray for two minutes, you feel the heat in the room get hotter, a portal opens behind you]
+
+we're in the charred observatory but with no fire?? zhurenir looks abit different the upper half of his face THE FLAME THAT BURNT NESSUS, sylvaris is completely cloaked, ezra disappears!!!!!
+z - erveii. its been a while. well, its been a while, to me at least. 
+- hes going to dispell some magic, and an etherial clock goes away. time dialation, its taken some time to contemplate.
+z - (PHANTOM LIBERTY STARTS PLAYING WHAT THE FUCKASJFLASDHF) nearly a century-long oath broken because a priest cant shut his mouth. but, im not blind to my circumstances, nor the words that mael gave. i was hoping for it to just be me and missus karr. [he looks at a sword hilt. just the hilt. what the fuck] i wish to forgive the sins of your family, and lift the oath of vengence. yk, xallazar and ___ called me insane for calling you my marked one. instead ive given you so much leniency. [looks at ikelos, sighs, swallows his pride] IM SORRY. 
+e - go on, say it, what are you sorry for? which part?
+z - tormenting your family for the past century, tormenting you. well?
+e - yeah, ufeltor's interesting. cuz, obviously youre powerful, obviously you're horrible. but i never believed that anyone would actually see you as a god. i mean, the way i see it, the way i've seen it, since, yk when i almost died at the peace treaty signing, when you extended that favour to save me. you're just... the same damn archdevil. and the same stupid little owlin that was starving out on the streets of vyrea, begging for the raven queen, begging for anyone else to do his dirty wokr fro him, begging for asmodeus. the same one that tricked his way into becoming half a god. faith? the idea that anyone could find it from you is astounding. 
+z - is that it?
+e - i don't know. i don't know what that apology means from you. what's one sorry in the face of a hundred years of vengence? whats an apology from the god of conflagration?
+z - everything. [he dissapears and xallazar comes in.]
+x - okay.. lets see. let me count on my fingers how many people have died from the curse?
+e - the point of the curse is to prove hes right.
+x - do you know how many times i tried to convince him to burn that fucking forest to the ground? i told him he shouldve ended that entire bloodline. its crazy, its absurd. 
+e - obviously he didn't burn the entire bloodline because he wouldnt have anything to do.
+x - ufeltor was the first plave zhrenir had to be a diety (???) hes tried his damnest to treat you with the highest amount of respect. i dont think you realize that was his people, they were MY people. yk what i can't do it. i can't bring myself to convince you exactly the gravity of what your family has done and exactly the gravity of how lenient we've been.
+e - then try.
+x - even with the oath of vengence, all zhrenir wanted to do was the bring your part of the family back.
+e - well he succeeded halfway [gestured to her wings]
+x - tell me, if you had children, and they begged you so dearly to get a cheap little toy in the store, would you do it for him? and for the child, its such a small thing to do, you watch the child grow up, hes the light in your eyes. and then you see that child get murdered. in front of your eyes. what would you do? now imagine a hundred of them. and the rest of the family asks you every single day to get revenge. but! for some reason, the father decides no,, lets give them another chance. show them their wrongdoings, forgive them.  and yes, i wont deny it, i wont deny it one bit, me and zhrenir tormented your side of the family, but we never laid a finger on them. lets give them a chance! so go one hundred years and the curse is all but done. because zhrenir was convinced to lift to curse on every single member of your family except for you. because really, what has the curse done to you? what has it done to you? do you have nightmares every single night? are your bones hollow? no. in fact, zhrenir entertained the idea of giving you a pact. of all the things he couldve done. he gave you a pact. gave you strength to find your wife, and... 
+e - i feel bad for you. that youve been immortalized as these CONCEPTS. immortality as half a person, half a thing. its like giving a child immortality, its like giving it to a dog. 
+
+e - the first generation, curse them, sure. the second? the third? the fourth? i dont know if a god like you can be reasonable. 
+x - im revoking section 4.?? of the contract
+
+sylvaris is missing his left hand, very large improperly healed scar
+- his soul and body were separated, this is the image of his soul
+- a mrual, thousands of soldiers on this battles, with seven people, an adamantine dragon, a deranged adamantine dragon of enormal size, a time dragon with white scales, a human in black plate armour with a devine sword, fifth is an elf with white hair, skin is cosmic violet, sixth is a giant woman with ivory hair with twin baldes, an equally gaint gaunt humanoind with thousands of gray strands coming from his neck
+why is zhrenir lighting the flame that burnt nessus, hes only taken that form three times before, he only times he goes into that form is when he's absolutely 100% sure of something. nothing would eve stop him from achieving what he is going to do. he burnt the entirety of nessus, to escape his deal with asmodeus.
+the fourth time he was just talking to me about it, he was so ready to talk. to erveii.
+
+mural on the cellar - zhrenir in the firey form putting his hand down towards the town of ufeltor, drawings of people with their swords raised up high
+
+zhrenir appears behind ikelos ravien and keyrie, he doesnt even acknowledge them, he twists his hand and the window morphs into a door that opens and leads towards a balcony, erveii stands at the door and follows zhrenir, summons some alcohol and pours himself a shot, the same as mael.
+z - yknow of all your harsh words, i think the most cutting of all is yeah, i still dont feel like a diety, not int he slightest, fusing with xallazar was a taxing endeavor, i still can't let go of "mortal pleasures". i never told xallazar this. see, when i gathered all my exarchs, malteus, zeref, malva, stark. that was more about power than anything. i wanted reliable servants to carry on my will. then i become a deity and... it changed things for the better. honestly, im still a bit of a bastard, didn't change on my own, no... but, rylanor. he was mortal, sure, but, he was everything i wanted to be when it came to being a deity. always there for his people, never once did he betray a promise, betray an oath, he was the most devout. and, really was my favourite, i will say. so when his own family killed him for his faith, i had to do something. but of all the things rylanor wouldve wanted me to do, killing his entire side of the family was definitely not one of them. i dont expect any sympathies for my story. i jsut wanted you to know. lie through your teeth, dont lie, i dont care. just understand that there was reason for your treatment. was it right? as a diety, absolutely. so many prayers for revenge, vengeance, to hold my duty, but... as 
+e - from the perspective of someone, something, like you. i understand it. i can hate you for it, but i can understand it.
+zhrenir genuinely smiles
+### 7th of Malphan (BIRFDAY)
+ezra bakes ikelos a cake :D
+
+in 24 hours we will all be entering the first layer of baator what the fuck bruh

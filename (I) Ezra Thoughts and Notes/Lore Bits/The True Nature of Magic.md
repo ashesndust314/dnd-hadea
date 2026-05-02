@@ -1,0 +1,17 @@
+*Typhaeon   325 BE*
+
+Magic, in all its forms, is the lifeblood of the Great Wheel, a force that shapes reality and seems to defy the limits of mortal understanding. Many scholars have tried to categorize magic in its entirety to no avail. Centuries upon centuries of study, yet not one soul on this planet has ever truly grasped the nature of this esoteric art. Hubris is likely the culprit. That, paired with fundamental misinterpretations of how magic truly works. But how am I different from the rabble, one may ask? 
+ㅤ
+Simple; my hubris is well justified. More so than any other mortal in existence. I have done within a small fraction of my lifespan what so many other before me could not do in the entirety of their lifetimes — master magic in its entirety. And now, here I stand, writing to the world my discoveries.
+ㅤ
+Across the planes, Elminster defines four fundamental types of magic. These magics stand as the pillars upon which all natural phenomena are built: 
+- Arcane, the magic of intellect and will, woven from the intricate threads of the Weave
+- Divine, the power of faith and devotion, channelled through the gods and their chosen servants
+- Psionics, the magic of the mind, unbound by the Weave or divine realms
+- Elemental, the raw force of nature itself, the primal energy that fuels creation
+ㅤ
+Each instance of these four magics resonates at a unique frequency, its essence distinct and irreducible, yet all are bound by the universal truth that magic, in its infinite complexity, is an iteration of a phenomenon known as The Balance. This idea of absolute balance was granted to me in my audience with Asgorath. To elaborate, every concept in existence can be thought of as coin, where one side cannot exist without the other: good and evil, life and death, order and chaos. Magic is no exception. Each of the four magic pillars has an equal and opposite magic associated with them, for a total of eight kinds of magic throughout the Planes of Existence — 4 positive and 4 negative magics.
+ㅤ
+Yet, there’s a fundamental flaw with this outlook on positive and negative magic that both Elminster and Lady Kereska have pointed out; there are no counterparts for divine or elemental magic. The Weave has the Shadow Weave, and Psionics has Ki, but Elminster has often remarked that divine magic, being a direct conduit of the gods’ will, is too absolute to have an antithesis, considering that the gods created the Planes of Existence. Lady Kereska echoes this sentiment, also asserting that elemental magic, as the raw force of creation itself, is too primal and intrinsic to the fabric of reality to be countered by any form of negation. That, and elemental magic already has negative counterparts with itself, such as water and fire. Both of them argue that these magics are exceptions to the rule, their essences too deeply intertwined with the fundamental laws of existence to be unravelled or opposed. In this, they say that magic as a concept is fundamentally unknowable, only to be fully realized by Ao himself.
+ㅤ 
+However, this perspective raises a troubling question: if all things are bound by the principle of The Balance, then why do divine and elemental magics appear to exist outside this framework? Could it be that their negations are simply too ancient, or too powerful to have even existed at all? — or do they exist in forms so alien that even the greatest minds of magic have yet to comprehend them?

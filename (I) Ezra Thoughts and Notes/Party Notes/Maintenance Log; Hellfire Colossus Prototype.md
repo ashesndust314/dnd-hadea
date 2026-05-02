@@ -1,0 +1,3 @@
+Log ID: HE-8025-11
+
+After the latest round of testing, the Hellfire Colossus demonstrated a substantial advancement in combat performance compared to previous iterations and its predecessor, the Hellfire Engine. However, its deployment has been hindered by a critical operational limitation: the construct requires sustained high temperatures to function optimally, rendering it ineffective in cooler environments. This thermal instability necessitates constant monitoring and frequent servicing, significantly limiting its deployability in standard combat scenarios. Engineers are actively pursuing solutions to address these limitations, but time is of the essence if we aim to leverage its full potential in the war effort.

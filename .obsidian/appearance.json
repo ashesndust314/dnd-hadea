@@ -1,0 +1,13 @@
+{
+  "theme": "obsidian",
+  "baseFontSize": 17,
+  "cssTheme": "AnuPpuccin",
+  "accentColor": "#436d31",
+  "textFontFamily": "Franklin Gothic",
+  "interfaceFontFamily": "Franklin Gothic",
+  "showViewHeader": true,
+  "enabledCssSnippets": [
+    "extended-colorschemes"
+  ],
+  "showRibbon": true
+}

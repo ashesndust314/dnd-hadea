@@ -1,0 +1,9 @@
+The Null Decade, spanning from 10 BE to 0 AE, remains one of the most perplexing and hotly debated periods in the annals of Valaris’ history. This theory was characterized by an inexplicable absence of historical records regarding certain historical conflicts, legendary figures across the planet, and the ancient empire of Hadea. This theory has confounded scholars, mages, and historians for many a century.
+
+The Null Decade theory posits that during this ten-year period, an event of monumental cosmic significance occurred, one so profound that it erased, and perhaps even rewrote, many historical events within Valaris. This theory is based on 2 key observations:
+
+**Blanked History**
+The first piece of evidence that supports the Null Decade theory is the discovery of numerous books and scrolls from the period that were mysteriously "blanked out". The most common type of history that was erased was regarding historical conflicts and legendary figures, with over 10,000+ reported cases of blanked-out historical texts across the planet.  These texts only had their titles left, and when examined by arcane scholars, contained impossibly complex abjuration magic cast onto them. This magic was identical in every instance of blanked-out text throughout Valaris. No mage has ever managed to decipher these texts in the last few centuries. 
+
+**Memory Suppression**
+Perhaps the most unsettling evidence of the Null Decade theory is that not a **single** living being remembers the events that were erased within the 10,000+ blanked-out books. Even if the creature was born prior to 10 BE, that creature had no recollection of any of the targeted events that occurred within the Null Decade. However, these creatures had a perfect recollection of everything that happened before and afterward that decade. The most significant case of memory blanking was tied to the continent of Hadea, where not a single mortal remembers the ancient empire that existed there.

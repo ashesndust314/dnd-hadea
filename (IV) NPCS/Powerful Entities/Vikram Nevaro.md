@@ -1,0 +1,3 @@
+a 6ft 5 human golden embroidery, bleached blonde hair, the man is wearing no armour, wearing an aristocrat suit and pants, white blindfold with a rising run
+
+has arrows that pass through EVERYTHING, can react on movement to make opportunity, has 4 reactions, and evasions, and a reaction that lets him 1/4 the damage, an arrow that lets him teleport, and lair actions, blindfold guy, when he takes off the blindfold he can just hit you. he just hits you.

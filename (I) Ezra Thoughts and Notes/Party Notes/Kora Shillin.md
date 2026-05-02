@@ -1,0 +1,4 @@
+Ikelos was _real_ into Kora. She was a complete mystery to him - never speaking more than a few words, a few touches, before disappearing out into the street. He swooned over her for weeks before he finally convinced her to give him a chance. They hit it off well - Kora always had just enough intrigue to keep him coming again and again. He used to swear to Ace, and anyone else that would listen, that he’d never get enough of that girl till he knew her like a book. Then, he met Cordanthea. He cut things off with her quite quickly after that. Felt disloyal. He feels very guilty about this one.
+**Race:** High Elf
+**Physical Appearance**: Shorter hair, black. When she lets her bangs down, they cover most of her face. Usually seen with a hood.
+**Personality**: Quiet, gentle, if not manipulative. Ikelos knew next to nothing about her.

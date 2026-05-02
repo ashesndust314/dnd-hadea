@@ -1,0 +1,3 @@
+The Nexus Phylactery remains stable, and the resident undead have been able to retain their sanity more easily. Akram had to "deal with" some Thandir spies that came from the southern border of the city, however. Tensions are high as is. I don't want to poke the hornet's nest here. 
+
+The good news is that the deal with Ahrekarne went incredibly smoothly. We’ll be getting new shipments of infernal iron in a couple of weeks.

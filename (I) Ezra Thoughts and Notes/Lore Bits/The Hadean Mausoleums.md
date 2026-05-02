@@ -1,0 +1,5 @@
+_Ishmael Ichabod, 20 AE_
+
+They were a spur-of-the-moment idea more than anything. The Shattered Throne has already been built, but what about the others? Whilst my memories of them weren’t all fond, Typhaeon (See [[Malvogor, The Fourth Demon Prince]], [[Typhaeon, The Dragon Who Broke the World]]), Karleone, and Isolde deserved tombs worthy of their statuses. Our statuses. So I got to work creating the Hadean Mausoleums. They were to stand as testaments — odes if you will — to my fallen brothers and sisters.
+
+It was Galathor’s idea to nominate guardians to defend each mausoleum. As for the maps I stowed in the mausoleums…well, if someone really was ambitious enough to travel to all 3 mausoleums and uncover the _real_ history of this planet…then I think they deserved to learn of the only man I had ever called my superior. It’s what he would’ve wanted.

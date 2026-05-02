@@ -1,0 +1,13 @@
+(Courtesy of Ravien)
+The secretive 7th knightly order of Thandir, the Morninglord Knights are a group of 24 of the most devout paladins and clerics within the Church of Lathander. Each of these knights have been personally blessed by Volephiel and trained by the order's Head Chaplain, who officially leads and commands the utmost respect within the order. 
+ㅤ
+Over 95% of the citizens in Thandir don’t even know the order exists, and the ones that do say it’s name with the utmost reverence. In sheer importance to the king, the Morninglord Knights are likely equal to that of Volephiel and House Valcante, as they played an instrumental part in King Eldran’s crusade across southern Hadea. The role they took in the crusade was that of an unstoppable, elite task force, taking out key personnel and infrastructure belonging to Falchost’s neighboring enemy factions. After the campaign, their duty shifted to culling the agents of evil that came from beyond the Material Plane. Even with this duty, the order is only ever mobilized when the entire kingdom is under threat.
+ㅤ
+The Morninglord Knights are known for their distinctive plate armor of gold and rose quartz adorned with sun motifs, as well as their templar helmets fitted with golden crests and etchings marking the hour of the day they represent. Their weapons of choice are usually that of greatswords and longswords, imitating the fighting style of Volephiel himself. On top of this proficiency with blades, the knights have immense clerical talents rivalled by none throughout all of Hadea, as these chosen few are only selected from the highest rankings of the Lathander clergy. 
+ㅤ
+New members are only accepted when one of the twenty-four positions become vacant, and candidates must receive unanimous approval from the current knights. They say that the discipline and purity required to join the knights is so great, that once a knight is let into the order, they must cut off all ties from both their families, friends, and even the main Church, for even the slightest impurity from the common citizen could permanently taint the blessings bestowed by Volephiel.
+ㅤ
+As for the Head Chaplain, they’ve remained almost a complete mystery — even to Vesper and House Thalion — throughout the entirety of the kingdom’s existence. In fact, House Thalion has only ever put together 4 things regarding the chaplain: 
+- They’ve been Head Chaplain since the order’s conception
+- They’re on a first name basis with King Eldran
+- They have an attitude more akin to a cocksure sellsword than an actual chaplain.

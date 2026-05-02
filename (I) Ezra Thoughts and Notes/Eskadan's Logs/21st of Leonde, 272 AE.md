@@ -1,0 +1,5 @@
+Necristad has been better than ever after the creation of the Nexus Phylactery. Ghandris has been a bit rowdy as of late, but that's expected for a creature of his pride. I spent the morning tending to my garden of nightshade and moonflowers. Even after four centuries, watching things grow brings me peace. Poetic really, that one who has mastered death should find such joy in nurturing life. 
+
+My research into non-destructive applications of necromantic energy progresses well. I believe I'm close to perfecting a method of temporarily animating recently deceased livestock to help with the harvest of neighbouring villages, that is if they even wish to negotiate with the city in the first place.
+
+As for my research into the Hadean Knights, I'm dead sure that they are connected to the Null Decade in some way. None of my Legend Scroll spells have worked on the group. Not only this, but I have reached a very interesting breakthrough, however small it may be. I had thought this knight order was similar in size to typical orders, but in actuality there were less than 15 people in the so-called Hadean Knights. I'm not sure of the exact size however. 
