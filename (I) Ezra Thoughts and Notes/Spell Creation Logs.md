@@ -1,3 +1,4 @@
+
 ### Mana: Ricochet
 4 spell creation periods
 #### 1st of Malphan
@@ -37,3 +38,13 @@
 8 hours when we get back to vinlimar (36) (4 spell periods done, made kinetic inversion)
 #### 13-15th of Raumathor
 20 hours to affliction
+#### 18th of Raumathor
+4 hours in hell to affliction
+2 hours to affliction (long rest)
+#### 19th of Raumathor
+2 hours to affliction (long rest)
+#### 24th of Raumathor
+70% of the project is finished
+4 hours to affliction
+#### 25th of Raumathor
+10 hours, 80% of project is finished

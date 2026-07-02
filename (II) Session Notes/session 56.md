@@ -188,7 +188,7 @@ s - well, like i said, i worked very hard to maintain this level of secrecy. esp
 i - yeah and now you got house thalion to thank that we're here at all. just treat ravien with a bit more respect, yeah?
 
 the mind palace has been warped the dome that encompasses the mind palace has a noticable cut in it.
-
+#### The worst military propaganda in the world
 it's night time when i scry on faram's brother
 - im staring at the aftermath of the thermobaric bolt. instead of the wall being rebuilt it's been torn down. there's a whole bunch of soldiers tending to the operation and a whole bunch more patrolling. currently he's looking at a casualty report, selivus has a bit of shock and a bit of relief on his face
 - the casualty report has maybe, confirmed 10 from bastonis side were caught in the blast, the estimates on thandir's side, the unconfirmed count was 2000
@@ -236,3 +236,5 @@ c - hey, listen kiddo i like the enthusiasm but relax. not gonna go off and shed
 sel - shit, thanks! [he goes off]
 sev - what are you gonna do?
 c - what, me? im gonna pay the king a visit [he teleports away]
+
+faram hands ezra a book named "offloading a spell to an inner subconscious"

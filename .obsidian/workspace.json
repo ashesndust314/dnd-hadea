@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "(II) Session Notes/session 56.md",
+                "file": "(I) Ezra Thoughts and Notes/Spell Creation Logs.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "session 56"
+              "title": "Spell Creation Logs"
             }
           },
           {
@@ -27,29 +27,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "(II) Session Notes/session 10.md",
+                "file": "(II) Session Notes/session 61.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "session 10"
-            }
-          },
-          {
-            "id": "0025be7966436418",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "(II) Session Notes/session 55.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "session 55"
+              "title": "session 61"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -81,8 +68,8 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "brother",
-                "matchingCase": false,
+                "query": "",
+                "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
@@ -175,13 +162,23 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "72bc96d18d74054b",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -191,22 +188,34 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "dc4ad3e40c9c2688",
+  "active": "215b4bb2fdcd6448",
   "lastOpenFiles": [
-    "(II) Session Notes/session 54.md",
+    "(I) Ezra Thoughts and Notes/Spell Creation Logs.md",
+    "(II) Session Notes/session 61.md",
     "(II) Session Notes/session 55.md",
+    "(II) Session Notes/session 25.md",
+    "(II) Session Notes/session 35.md",
+    "(I) Ezra Thoughts and Notes/Eskadan's Logs/23rd of Ironada, 310 AE.md",
+    "(I) Ezra Thoughts and Notes/Eskadan's Logs/21st of Leonde, 272 AE.md",
+    "(I) Ezra Thoughts and Notes/Eskadan's Logs/11th of Ichamael, 112 AE.md",
+    "(II) Session Notes/session 60.md",
+    "(II) Session Notes/session 59.md",
+    "(II) Session Notes/session 58.md",
+    "(II) Session Notes/session 57.md",
     "(II) Session Notes/session 56.md",
+    "(II) Session Notes/session 54.md",
+    "(I) Ezra Thoughts and Notes/Lore Bits/Malvogor, The Fourth Demon Prince.md",
+    "(II) Session Notes/session 10.md",
     "(I) Ezra Thoughts and Notes/Party Notes/Mael's Ascendency Speech.md",
     "(IV) NPCS/Cassius Vertiger.md",
     "(IV) NPCS/Cassiopeia Kar - MISSING.md",
     "(IV) NPCS/Ashen Order/Ezrian.md",
     "(II) Session Notes/session 2.md",
-    "(II) Session Notes/session 10.md",
     "(II) Session Notes/session 3.md",
-    "(I) Ezra Thoughts and Notes/Spell Creation Logs.md",
     "(II) Session Notes/session 42.md",
     "(II) Session Notes/session 51.md",
     "(II) Session Notes/session 52.md",
