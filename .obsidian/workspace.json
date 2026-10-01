@@ -56,7 +56,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -194,31 +196,31 @@
   },
   "active": "215b4bb2fdcd6448",
   "lastOpenFiles": [
-    "(I) Ezra Thoughts and Notes/Spell Creation Logs.md",
-    "(II) Session Notes/session 61.md",
-    "(II) Session Notes/session 55.md",
+    "Untitled.base",
+    "(II) Session Notes/session 38.md",
+    "(II) Session Notes/session 39.md",
+    "(II) Session Notes/session 43.md",
+    "(II) Session Notes/session 44.md",
+    "(II) Session Notes/session 54.md",
+    "(II) Session Notes/session 45.md",
     "(II) Session Notes/session 25.md",
+    "(II) Session Notes/session 26.md",
+    "(II) Session Notes/session 58.md",
+    "(II) Session Notes/session 59.md",
+    "(II) Session Notes/session 60.md",
+    "(II) Session Notes/session 61.md",
+    "(I) Ezra Thoughts and Notes/Spell Creation Logs.md",
+    "(II) Session Notes/session 55.md",
     "(II) Session Notes/session 35.md",
     "(I) Ezra Thoughts and Notes/Eskadan's Logs/23rd of Ironada, 310 AE.md",
     "(I) Ezra Thoughts and Notes/Eskadan's Logs/21st of Leonde, 272 AE.md",
     "(I) Ezra Thoughts and Notes/Eskadan's Logs/11th of Ichamael, 112 AE.md",
-    "(II) Session Notes/session 60.md",
-    "(II) Session Notes/session 59.md",
-    "(II) Session Notes/session 58.md",
     "(II) Session Notes/session 57.md",
     "(II) Session Notes/session 56.md",
-    "(II) Session Notes/session 54.md",
     "(I) Ezra Thoughts and Notes/Lore Bits/Malvogor, The Fourth Demon Prince.md",
     "(II) Session Notes/session 10.md",
     "(I) Ezra Thoughts and Notes/Party Notes/Mael's Ascendency Speech.md",
     "(IV) NPCS/Cassius Vertiger.md",
-    "(IV) NPCS/Cassiopeia Kar - MISSING.md",
-    "(IV) NPCS/Ashen Order/Ezrian.md",
-    "(II) Session Notes/session 2.md",
-    "(II) Session Notes/session 3.md",
-    "(II) Session Notes/session 42.md",
-    "(II) Session Notes/session 51.md",
-    "(II) Session Notes/session 52.md",
-    "(II) Session Notes/session 53.md"
+    "(IV) NPCS/Cassiopeia Kar - MISSING.md"
   ]
 }
