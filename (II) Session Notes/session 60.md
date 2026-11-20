@@ -108,7 +108,7 @@ after 24 hours, ahrekarne wakes up and starts making the teleportation circle in
 - from here to the material plane, 6 circles minimum
 - making a teleportation glyph is like making a spell from scratch 
 
-#### 28th of Raumathor
+#### 25th of Raumathor
 we all teleport out, there's a 1 minute wait in a black void, no one else around us
 - eventually we see colour, we're at the town square of ufeltor
 
